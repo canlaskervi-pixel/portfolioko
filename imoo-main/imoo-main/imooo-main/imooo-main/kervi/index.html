@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+     <nav>
+        <div class="logo">
+            <a href="#"><img src="images/logo.png" alt="Logo"></a>
+        </div>
+
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="resume.html">Resume</a>
+            <a href="contact.html">Contact</a> 
+            <a href="Education.html">Educational</a> 
+            <a href="achieve.html">Achievements</a> 
+        </div>
+    </nav>
+</header>
+
+    <section class="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Kervi Santos</h1>
+            <h3>And I'm a <span>Frontend Developer</span></h3>
+            <p>Future Developer in our Barangay, Balaba.</p>
+            <a href="resuME.html" class="btn">click Me </a>
+        </div>
+
+        <div class="home-img">
+            <img src="images/akolangto.jpg" alt="Profile Picture">
+        </div>
+    </section>
+<script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.onclick = function () {
+        navLinks.classList.toggle("active");
+    };
+</script>
+</body>
+</html>
